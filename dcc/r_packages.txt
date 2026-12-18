@@ -1,0 +1,18 @@
+# Pinned R packages of the knockoff and stability selection methods, in installation order
+# Read by dcc/install_r_packages.R and dcc/check_env.py
+lattice 0.22-6
+Matrix 1.7-0
+codetools 0.2-20
+iterators 1.0.14
+foreach 1.5.2
+shape 1.4.6.1
+survival 3.6-4
+Rcpp 1.0.13
+RcppEigen 0.3.4.0.1
+glmnet 4.1-8
+corpcor 1.6.10
+RSpectra 0.16-2
+gtools 3.9.5
+Rdsdp 1.0.5.2.1
+knockoff 0.3.6
+stabs 0.7-1

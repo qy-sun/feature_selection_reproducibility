@@ -1,0 +1,17 @@
+# Python packages (R packages in dcc/r_packages.txt)
+numpy==1.26.4
+scipy==1.13.1
+scikit-learn==1.5.1
+matplotlib==3.9.2
+joblib==1.4.2
+threadpoolctl==3.5.0
+# comparison methods (figureS2.py and figureS5.py)
+pandas==2.2.2
+patsy==0.5.6
+statsmodels==0.14.2
+ipss==2.0.1
+rpy2==3.5.17
+# gradient boosting (applications)
+xgboost==3.3.0
+# simulations/figure4.py --simulate only
+numba==0.60.0

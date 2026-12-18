@@ -1,0 +1,26 @@
+# Conda environment of the simulations and applications
+# Read by dcc/setup.sh and dcc/check_env.py
+name: reproducibility
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.12.7
+  - pip
+  - r-base=4.4.1
+  - compilers   # C, C++ and Fortran compilers for the R packages and rpy2
+  - make
+  - pip:
+      - numpy==1.26.4
+      - scipy==1.13.1
+      - scikit-learn==1.5.1
+      - matplotlib==3.9.2
+      - joblib==1.4.2
+      - threadpoolctl==3.5.0
+      - pandas==2.2.2
+      - patsy==0.5.6
+      - statsmodels==0.14.2
+      - xgboost==3.3.0
+      - ipss==2.0.1
+      - rpy2==3.5.17
+      - numba==0.60.0

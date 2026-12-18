@@ -1,0 +1,7 @@
+__pycache__/
+.DS_Store
+results/
+data/raw/
+data/*.part
+dcc/logs/
+*.tgz
